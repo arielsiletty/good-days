@@ -1,4 +1,4 @@
-# 🚀 Freebuff Unbundle — Bypass Regional Restriction
+# 🚀 Freebuff Unbundle
 
 > **Bypass region lock Freebuff** — Buka akses ke **SEMUA MODEL AI** (DeepSeek, GPT-4o, Claude, Gemini, dll) dari region Indonesia/terbatas.
 
