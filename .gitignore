@@ -1,0 +1,25 @@
+# Freebuff bypass project
+
+# Logs
+mitm-traffic.log
+
+# MITM generated certs
+.mitm-certs/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Freebuff config (sensitive)
+credentials.json
+freebuff-instance-owner.json
+freebuff-metadata.json
+message-history.json
+
+# Backup files
+*.backup
+*.backup2
