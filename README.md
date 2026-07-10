@@ -250,7 +250,36 @@ A: Dari IP address. Makanya VPN Eropa atau proxy bisa bypass.
 3. **SSL MITM Warning** — Sistem akan warning soal certificate tidak trusted
 4. **No Warranty** — Script ini untuk edukasi, gunakan dengan bijak
 
----
+File yang saya ubah:
+┌────────────────────────────────┬────────────────────┬────────────────────────────────────────────────────┐
+│ File                           │ Sebelum            │ Sesudah                                            │
+├────────────────────────────────┼────────────────────┼────────────────────────────────────────────────────┤
+│ bypass/patch-freebuff-v2.js:17 │ 'C:/Users/Siletty' │ process.env.USERPROFILE || process.env.HOME || '~' │
+│ bypass/apply-patch.js:15       │ 'C:/Users/Siletty' │ process.env.USERPROFILE || process.env.HOME || '~' │
+└────────────────────────────────┴────────────────────┴────────────────────────────────────────────────────┘
+📦 Cara pake : 
+Cuma perlu 2 langkah:
+// bash
+# 1. Clone repo (dari mana aja, PC siapapun)
+git clone https://github.com/indonesianviking/good-days.git
+cd good-days
+ 
+# 2. Jalankan langsung (udah universal!)
+taskkill /f /im freebuff.exe
+node bypass/patch-freebuff-v2.js
+freebuff
+Atau kalo mau copy langsung ke folder manicode:
+// bash
+# Copy script dari repo ke folder manicode
+cp bypass/patch-freebuff-v2.js $USERPROFILE/.config/manicode/
+cp bypass/apply-patch.js $USERPROFILE/.config/manicode/
+ 
+# Langsung jalanin
+cd $USERPROFILE/.config/manicode
+node patch-freebuff-v2.js
+freebuff
+> ⚠️ Yang penting: Jangan pake file  apply-patch.js  yang original di  ~/.config/manicode/  karena masih hardcode  C:/Users/Siletty . Pake yang dari repo GitHub aja!
+Script otomatis deteksi username siapapun via  process.env.USERPROFILE  🔥
 
 ## 📜 Cara Push Repo Ini
 
