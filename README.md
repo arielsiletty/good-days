@@ -57,20 +57,40 @@ if (accessTier === "limited") {
 
 #### Cara menjalankan:
 
-**Opsi A — Node.js (recommended):**
+**Opsi A — Command original (langsung dari folder manicode):**
 
 ```bash
-# Backup & patch binary
+# 1. Tutup semua freebuff dulu biar file bisa di-patch
+ taskkill /f /im freebuff.exe
+ taskkill /f /im node.exe
+
+# 2. Patch pake script yang udah siap
+cd %USERPROFILE%\.config\manicode
+node patch-freebuff-v2.js
+
+# 3. Jalankan Freebuff yang sudah di-patch
+freebuff
+```
+
+> **Penjelasan:** `taskkill` diperlukan karena Windows mengunci file `.exe` yang sedang berjalan. Script `patch-freebuff-v2.js` akan mencari semua string `"limited"` di JS bundle binary dan menggantinya dengan `"xxxxxxx"`.
+
+**Opsi B — dari folder proyek `good-days/`:**
+
+```bash
+# Patch langsung dari folder repo
 node bypass/apply-patch.js
 
-# Jalankan Freebuff (bypassed!)
+# Atau pake versi yang setara dengan command asli
+node bypass/patch-freebuff-v2.js
+
+# Jalankan
 freebuff
 
-# Kalo error, restore backup:
+# Restore kalo error
 node bypass/apply-patch.js restore
 ```
 
-**Opsi B — PowerShell:**
+**Opsi C — PowerShell:**
 
 ```powershell
 # Patch
@@ -81,20 +101,6 @@ powershell -ExecutionPolicy Bypass -File bypass/patch-freebuff.ps1 -Restore
 
 # Jalankan Freebuff
 freebuff
-```
-
-**Opsi C — Patch dengan analisis:**
-
-```bash
-# Patch v1 (patch semua "limited")
-node bypass/patch-binary.js
-
-# Patch v2 (hanya target JS region)
-node bypass/patch-freebuff-v2.js
-
-# Restore kalo error
-node bypass/patch-binary.js restore
-node bypass/patch-freebuff-v2.js restore
 ```
 
 ---
