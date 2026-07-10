@@ -1,6 +1,6 @@
 # 🚀 Freebuff Unbundle
 
-> **Bypass region lock Freebuff** — Buka akses ke **SEMUA MODEL AI** (DeepSeek, GPT-4o, Claude, Gemini, dll) dari region Indonesia/terbatas.
+> **Bypass region lock Freebuff** Buka akses ke **SEMUA MODEL AI** (DeepSeek, GPT-4o, Claude, Gemini, dll) dari region Indonesia/terbatas.
 
 ![Freebuff](https://img.shields.io/badge/Freebuff-0.0.120-blueviolet) ![Platform](https://img.shields.io/badge/Platform-Win32--x64-blue) ![Metode](https://img.shields.io/badge/Metode-Binary%20Patch%20%2B%20MITM%20Proxy-success)
 
