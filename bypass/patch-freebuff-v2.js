@@ -14,7 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const BINARY = path.join(process.env.USERPROFILE || 'C:/Users/Siletty', '.config', 'manicode', 'freebuff.exe');
+const BINARY = path.join(process.env.USERPROFILE || process.env.HOME || '~', '.config', 'manicode', 'freebuff.exe');
 const BACKUP = BINARY + '.backup';
 
 // JS code region boundaries (Bun JS bundle)
