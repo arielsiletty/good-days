@@ -65,7 +65,7 @@ taskkill /f /im freebuff.exe
 taskkill /f /im node.exe
 
 # 2. Patch pake script yang udah siap
-cd %USERPROFILE%\.config\manicode
+cd $USERPROFILE/.config/manicode
 node patch-freebuff-v2.js
 
 # 3. Jalankan Freebuff yang sudah di-patch
