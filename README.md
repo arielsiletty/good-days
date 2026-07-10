@@ -61,8 +61,8 @@ if (accessTier === "limited") {
 
 ```bash
 # 1. Tutup semua freebuff dulu biar file bisa di-patch
- taskkill /f /im freebuff.exe
- taskkill /f /im node.exe
+taskkill /f /im freebuff.exe
+taskkill /f /im node.exe
 
 # 2. Patch pake script yang udah siap
 cd %USERPROFILE%\.config\manicode
