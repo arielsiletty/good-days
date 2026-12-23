@@ -254,8 +254,8 @@ File yang saya ubah:
 ┌────────────────────────────────┬────────────────────┬────────────────────────────────────────────────────┐
 │ File                           │ Sebelum            │ Sesudah                                            │
 ├────────────────────────────────┼────────────────────┼────────────────────────────────────────────────────┤
-│ bypass/patch-freebuff-v2.js:17 │ 'C:/Users/Siletty' │ process.env.USERPROFILE || process.env.HOME || '~' │
-│ bypass/apply-patch.js:15       │ 'C:/Users/Siletty' │ process.env.USERPROFILE || process.env.HOME || '~' │
+│ bypass/patch-freebuff-v2.js:17 │ 'C:/Users/prabowo' │ process.env.USERPROFILE || process.env.HOME || '~' │
+│ bypass/apply-patch.js:15       │ 'C:/Users/prabowo' │ process.env.USERPROFILE || process.env.HOME || '~' │
 └────────────────────────────────┴────────────────────┴────────────────────────────────────────────────────┘
 📦 Cara pake : 
 Cuma perlu 2 langkah:
